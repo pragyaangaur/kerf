@@ -2,7 +2,7 @@
 
 **Version control that understands geometry.**
 
-[Open the playground](https://pragyaangaur.dev/Kerf/) to try it in your browser. Nothing is uploaded and nothing is precomputed. The geometry kernel, the diff, and the merge all run on your machine.
+[Open the playground](https://pragyaangaur.dev/kerf/) to try it in your browser. Nothing is uploaded and nothing is precomputed. The geometry kernel, the diff, and the merge all run on your machine.
 
 Git tracks bytes. A CAD file is bytes that mean something, and the gap between those two facts breaks the workflow in four places.
 
@@ -17,7 +17,7 @@ Fixing this is not a matter of adding version history, because every CAD system 
 
 ## Try it without installing anything
 
-The [playground](https://pragyaangaur.dev/Kerf/) has three things to do.
+The [playground](https://pragyaangaur.dev/kerf/) has three things to do.
 
 1. **Edit and compare.** Drag a parameter and watch the diff appear. New material turns green, material that went away turns red, and the panel names the parameter that moved along with the features it drives.
 2. **Equations.** Rewrite any equation and the part rebuilds. Point one at a name that does not exist and kerf reports it the way a rebuild error would. Then drive a parameter across a range and the chart shows the volume it produces and the values where the part stops building.
@@ -29,7 +29,7 @@ The [playground](https://pragyaangaur.dev/Kerf/) has three things to do.
 Kerf needs Python 3.10 or newer and NumPy. Both 3.10 and 3.12 are covered by the test matrix. There are no other dependencies.
 
 ```bash
-git clone https://github.com/pragyaangaur/Kerf.git
+git clone https://github.com/pragyaangaur/kerf.git
 cd Kerf
 pip install -e .
 kerf --help

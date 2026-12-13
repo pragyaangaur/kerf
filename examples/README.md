@@ -17,4 +17,4 @@ Or build the whole demo repository, which includes branches and a merge that col
 kerf demo my-demo
 ```
 
-The same parts drive the [browser playground](https://pragyaangaur.github.io/Kerf/), where they live in `web/parts`.
+The same parts drive the [browser playground](https://pragyaangaur.github.io/kerf/), where they live in `web/parts`.
